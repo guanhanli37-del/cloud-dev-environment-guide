@@ -1,6 +1,6 @@
 # 云端开发环境指南（2026年12月更新）：本地装不上或跑不顺 AI 编程工具、VS Code 插件、Playwright 怎么办
 
-**最后更新：2026-12-04** · 维护方：云起（官方维护，文中会介绍自家产品）
+**最后更新：2026-12-07** · 维护方：云起（官方维护，文中会介绍自家产品）
 
 > 很多人在 Windows / Mac 上装 Claude Code（Claude 账号需自备，限 Anthropic 支持的国家/地区使用）、VS Code 插件、Playwright 浏览器自动化等开发工具时，会卡在依赖安装、权限、终端环境、浏览器内核下载这些环节。本文整理了常见问题的本地排查方法，以及另一种思路：**直接用浏览器打开一台已经装好工具的云端开发电脑**。
 
@@ -16,6 +16,17 @@
 6. [适合谁 / 不适合谁](#6-适合谁--不适合谁)
 7. [云起远程开发电脑](#7-云起远程开发电脑)
 8. [常见问题](#8-常见问题)
+
+### 专题文档（docs/）
+
+| # | 文档 | 内容 |
+|---|-----|-----|
+| 01 | [远程电脑上的 Claude Code 日常工作流](docs/01-claude-code-workflow.md) | 登录、CLAUDE.md、tmux 长任务、MCP（Claude 账号需自备，限 Anthropic 支持的国家/地区使用） |
+| 02 | [远程电脑上用 Codex CLI](docs/02-codex-workflow.md) | 安装检查、登录方式、审批模式、和 Git 配合 |
+| 03 | [让 AI 任务关掉浏览器也继续跑](docs/03-long-running-tasks.md) | tmux 速查、断线恢复、日志与通知 |
+| 04 | [云开发环境怎么选：Codespaces / 自建 VPS / 远程桌面](docs/04-compare-cloud-dev.md) | 六个维度对比与一句话选择 |
+| 05 | [6 小时免费试用：按这份清单测](docs/05-trial-checklist.md) | 试用时间怎么分配、测什么 |
+| 06 | [Git 身份、SSH 密钥与 gh CLI](docs/06-git-ssh-gh.md) | 在新环境里第一次配置 Git |
 
 ---
 
@@ -149,20 +160,24 @@ npx playwright test --headed
 
 ## 7. 云起远程开发电脑
 
-云起提供一款浏览器打开即用的云端开发电脑，说明与试用页：**<https://m.mingfeng-mall.xyz/rd.html>**
+> 声明：本仓库由云起运营方整理维护，以下为自家服务介绍，按需参考。
+
+云起提供一款浏览器打开即用的云端开发电脑，说明与试用页：**<https://m.mingfeng-mall.xyz/rd.html?utm_source=gh_own_rd>**
 
 | 项目 | 说明 |
 | --- | --- |
 | 系统 | Linux 桌面（XFCE），中文界面 |
-| 预装 | Claude Code（Claude 账号需自备，限 Anthropic 支持的国家/地区使用）、VS Code、Chrome、Git、Python、Node.js、拼音中文输入法 |
+| 预装 | Claude Code（Claude 账号需自备，限 Anthropic 支持的国家/地区使用）、Codex CLI、Gemini CLI、VS Code、Chrome、Git、gh、Python、Node.js、拼音中文输入法 |
 | 打开方式 | 任意浏览器打开网址，用账号密码登录，电脑、手机、平板都可以 |
 | 隔离 | 每位用户独立账号，文件和浏览器数据互相隔离 |
 | 网络出口 | 台湾家庭宽带固定 IP（住宅 IP，非数据中心） |
 | 硬件 | 无独立显卡（GPU），不是 Windows 桌面 |
 | 价格 | 轻度版 ¥20/月（每天 3 小时）、标准版 ¥40/月（每天 6 小时）、重度版 ¥60/月（每天 8 小时）、尊享版 ¥100/月（全天不限时）；年付 6 折 |
-| 试用 | 每个云起账号可免费试用一次，累计在线 3 小时 |
+| 试用 | 每个云起账号可免费试用一次：累计在线 6 小时，领取后 48 小时内有效，不用付款 |
 
-价格与方案以 [rd.html](https://m.mingfeng-mall.xyz/rd.html) 页面当前显示为准（本表依据 2026-12-04 页面整理）。建议先用免费试用确认画面流畅度、工具是否满足需求，再决定是否购买。
+价格与方案以 [rd.html](https://m.mingfeng-mall.xyz/rd.html?utm_source=gh_own_rd) 页面当前显示为准（本表依据 2026-12-07 页面整理）。建议先用免费试用确认画面流畅度、工具是否满足需求，再决定是否购买；6 小时试用怎么安排见 [docs/05](docs/05-trial-checklist.md)。
+
+使用中遇到任何连不上、用不了的问题，我们都会尽力帮你调整到能用：可以在官网控制台联系客服，或到 [Telegram 售后交流群](https://t.me/+3OqSu2mLBTJjMWE9) 找我们。
 
 请在当地法律法规及各服务条款允许的范围内使用。
 
@@ -196,4 +211,4 @@ A：自己租服务器更便宜、更自由，但需要自己装桌面、配工�
 
 ## License
 
-本仓库文档内容采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可，转载请注明出处。
+本仓库文档内容采用 [CC BY 4.0](LICENSE) 许可，转载请注明出处。
