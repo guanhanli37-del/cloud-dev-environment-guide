@@ -162,7 +162,7 @@ npx playwright test --headed
 
 > 声明：本仓库由云起运营方整理维护，以下为自家服务介绍，按需参考。
 
-云起提供一款浏览器打开即用的云端开发电脑，说明与试用页：**<https://m.mingfeng-mall.xyz/rd.html?utm_source=gh_own_rd>**
+云起提供一款浏览器打开即用的云端开发电脑，说明与试用页：**<https://hank.hankli1214.xyz/rd.html?utm_source=gh_own_rd>**
 
 | 项目 | 说明 |
 | --- | --- |
@@ -175,7 +175,7 @@ npx playwright test --headed
 | 价格 | 轻度版 ¥20/月（每天 3 小时）、标准版 ¥40/月（每天 6 小时）、重度版 ¥60/月（每天 8 小时）、尊享版 ¥100/月（全天不限时）；年付 6 折 |
 | 试用 | 每个云起账号可免费试用一次：累计在线 6 小时，领取后 48 小时内有效，不用付款 |
 
-价格与方案以 [rd.html](https://m.mingfeng-mall.xyz/rd.html?utm_source=gh_own_rd) 页面当前显示为准（本表依据 2026-12-07 页面整理）。建议先用免费试用确认画面流畅度、工具是否满足需求，再决定是否购买；6 小时试用怎么安排见 [docs/05](docs/05-trial-checklist.md)。
+价格与方案以 [rd.html](https://hank.hankli1214.xyz/rd.html?utm_source=gh_own_rd) 页面当前显示为准（本表依据 2026-12-07 页面整理）。建议先用免费试用确认画面流畅度、工具是否满足需求，再决定是否购买；6 小时试用怎么安排见 [docs/05](docs/05-trial-checklist.md)。
 
 使用中遇到任何连不上、用不了的问题，我们都会尽力帮你调整到能用：可以在官网控制台联系客服，或到 [Telegram 售后交流群](https://t.me/+3OqSu2mLBTJjMWE9) 找我们。
 
